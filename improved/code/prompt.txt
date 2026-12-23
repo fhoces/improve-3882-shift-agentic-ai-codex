@@ -1,0 +1,2 @@
+PASTE HERE the prompt that Appendix F of the paper prints on page 49 (arXiv 2606.26959, version 1), in place of these lines. The text is the
+authors' and is not copied in this repository. Line breaks and the arrows that mark a broken line do not matter: the script takes them out.

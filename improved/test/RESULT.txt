@@ -1,0 +1,36 @@
+On made-up files. Passed or failed only; no number from these files is reported anywhere.
+
+passed: only eligible accounts are sampled, with all their requests
+passed: one request per user request since November 2025, with its own text
+passed: no account id in the request files
+passed: the thread option shows the earlier requests of the same thread and no later one
+passed: the pasted prompt is in every request, on one line
+passed: every answer is read, and every failure is listed
+passed: both panels equal the second calculation in R (default)
+passed: both panels equal the second calculation in R (--strict)
+passed: both panels equal the second calculation in R (--zero drop)
+passed: the two validation correlations equal R's
+passed: the scripts run end to end
+passed: files with a mistake, or a prompt that is not filled in, stop the scripts (8 cases)
+passed: the draw takes 1 in 1,000 of a million made-up ids, within 4 standard errors
+
+Planted errors (passed = the tests above catch it):
+passed: common.py: "plus", "pro"} -> "plus", "pro", "business"}
+passed: common.py: ("8h+", 480) -> ("8h+", 420)
+passed: 02_prepare_requests.py: "instructions": prompt -> "instructions": ""
+passed: common.py: skiprows=int(note) -> comment="#"
+passed: 01_sample.py: (acc.training_opt_in == "1") -> (acc.training_opt_in != "2")
+passed: 01_sample.py: & (acc.openai_staff == "0") -> removed
+passed: 01_sample.py: ["thread_id", "when", "turn_id"] -> ["thread_id", "sent_at", "turn_id"]
+passed: 01_sample.py: .cumcount() + 1 -> .cumcount()
+passed: 01_sample.py: local = t.when.dt.tz_convert(a.timezone) -> local = t.when.dt.tz_convert("Asia/Tokyo")
+passed: 02_prepare_requests.py: thread, earlier = r.thread_id, [] -> thread = r.thread_id
+passed: 02_prepare_requests.py: if r.in_window != 1: -> if False:
+passed: 03_read_answers.py: or value < 0 -> removed
+passed: 03_read_answers.py: if b.get("status") != "completed": -> if False:
+passed: 03_read_answers.py: bad[k] = "no answer" -> pass
+passed: 04_figure6.py: minutes >= limit -> minutes > limit
+passed: 04_figure6.py: ["month", "user_id"]).minutes.max() -> ["month", "user_id"]).minutes.mean()
+passed: 04_figure6.py: clip(upper=5) -> clip(upper=4)
+passed: 04_figure6.py: d = d[d.minutes > 0] -> pass
+passed: 05_validation.py: f(d.minutes[ok]) -> d.minutes[ok]

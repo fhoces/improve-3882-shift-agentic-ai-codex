@@ -1,0 +1,10 @@
+Points read from the picture of Figure 6, against the numbers the authors print. In percent.
+
+2025-12 1h+: read 35.4, printed 35.4 (text, page 12): agrees within 0.3
+2026-05 1h+: read 70.2, printed 70.2 (text, page 12, and label): agrees within 0.3
+2025-12 8h+: read 2.1, printed 2.1 (text, page 13): agrees within 0.3
+2026-05 8h+: read 25.7, printed 25.6 (text, page 13, and label): agrees within 0.3
+2026-05 30m+: read 80.6, printed 80.6 (label in the figure): agrees within 0.3
+2026-05 4h+: read 42.4, printed 42.4 (label in the figure): agrees within 0.3
+
+The 8-hour shares printed on page 13, May 2026 over December 2025: 25.6 / 2.1 = 12.2. Page 1 says nearly tenfold since the start of the year.

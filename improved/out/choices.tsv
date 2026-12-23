@@ -1,0 +1,19 @@
+choice	options	chosen	why	paper
+what the model sees	the request alone; the request after the earlier requests of its thread	the request alone (switch --context thread)	the paper rates "the prompts sent" and draws shares of turns. Its prompt speaks of the request in a conversation, which could mean the thread so far	pages 12, 14, 49
+answer schema	any	one number, minutes	the prompt asks for an answer in a schema, and the paper does not print the schema	page 49
+reasoning effort	the model's default; minimal; other	the model's default (switch --effort)	none is given for this prompt. The job-title classifier uses minimal effort	pages 35, 49
+version of gpt-5-mini	any dated version	the name as printed	no version is given	page 49
+which requests are rated	all requests of the sampled accounts; a part of them	all	the text says "a subset of queries" and then names the 0.1 percent sample of accounts. Read as the same thing	page 12
+sampling frame	all individual accounts that opted in; only those active in Codex	all in the accounts file	the shares are among active users, so accounts with no request do not enter them	pages 12, 14
+draw of the sample	any random draw	a hash of the account id with a seed (switch --seed)	not described. It gives the same sample each time	page 12
+at the threshold	at or above; above	at or above (switch --strict)	"at least one hour" in the text and "30m+" in the figure. The figure's note says "over" and the abstract "more than eight hours". Models tend to answer in round numbers, so this can matter	pages 1, 12, 14
+active user of a month	at least one rated request in the month; other	at least one rated request	"active Individual users" is not defined	page 12
+requests rated 0 minutes	kept as activity; left out	kept (switch --zero drop)	the prompt returns 0 when there is no substantive request. The paper does not say what follows	page 49
+requests with no usable rating	left out; counted as below the thresholds	left out, counted and listed	not mentioned	none
+clock for the month	UTC; other	UTC (switch --timezone)	not stated	none
+February and March 2026	filled; as they are	as they are. The table gives the days with requests in each month	the note says the data are partial and not which days are missing. A shorter month gives a user fewer chances to pass a threshold	page 14
+November 2025	shown; not shown	rated, not shown (switch --first-month)	turns are observed since November 2025 and the figure starts in December	pages 12, 14
+plan of an account	at the time of each request; one value	one value per account	not stated	page 2
+scale of the validation correlations	logarithm of the times; minutes	logarithm (switch --scale)	both time axes are logarithmic and the fitted line is straight on them. The paper says only that they are Pearson correlations	page 50
+place of the prompt in the call	the instructions; the first part of the message	the instructions, and the user's request as the message	not stated	page 49
+requests of a thread with the same time	any order	by request id	not mentioned. It sets the position in the thread for ties only	none
