@@ -5,14 +5,14 @@
 | Study | The Shift to Agentic AI: Evidence from Codex |
 | Authors | Drew Johnston, David Holtz, Alex Martin Richmond, Christopher Ong, Prasanna Tambe and Aaron Chatterji, 2026 |
 | Version used | arXiv 2606.26959, version 1, 25 June 2026, https://arxiv.org/abs/2606.26959v1 |
-| Census score before | 3 of 7: code and data not published; the data are OpenAI's private records |
-| Census score after | 4 of 7, mark "our code": code now exists, and it cannot run without the private records |
+| Census score before | 2 of 6: code and data not published; the data are OpenAI's private records |
+| Census score after | 3 of 6, mark "our code": code now exists, and it cannot run without the private records |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 3.43 dollars at API list prices: 2.10 for the searches, the code and its checks and 1.33 for the second check and this repository |
 
 ## 1. Summary
-The authors published neither code nor data. This work adds Python code, written from the paper, that goes from Codex usage records to the share of users with a request worth 8 hours of human work. The score moves to 4 because code now exists that a holder of the records can run. No result of the paper has been reproduced.
+The authors published neither code nor data. This work adds Python code, written from the paper, that goes from Codex usage records to the share of users with a request worth 8 hours of human work. The score moves to 3 because code now exists that a holder of the records can run. No result of the paper has been reproduced.
 
 ## 2. What the authors published
 The paper and its TeX source on arXiv. The source holds the figures as pictures and a file of the numbers printed in the text. Places searched on 23 December 2026:
